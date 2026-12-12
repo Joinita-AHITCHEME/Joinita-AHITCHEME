@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=2600&pause=700&color=F43F5E&center=true&vCenter=true&width=760&lines=%C3%89tudiante+en+L3+S%C3%A9curit%C3%A9+Informatique+%40+ESGIS;Passionn%C3%A9e+par+la+Cyberd%C3%A9fense+%26+les+R%C3%A9seaux;Du+concept+th%C3%A9orique+au+lab+pratique" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=2600&pause=700&color=F43F5E&center=true&vCenter=true&width=760&lines=%C3%89tudiante+en+L3+S%C3%A9curit%C3%A9+Informatique+%40+ESGIS;Cap+sur+la+S%C3%A9curit%C3%A9+Web%2C+APIs+%26+AppSec;Certifi%C3%A9e+Fortinet+NSE+1-3+%26+Cisco+NetAcad;Du+code+s%C3%A9curis%C3%A9+%C3%A0+la+d%C3%A9fense+r%C3%A9seau" alt="Typing animation" />
 </p>
 
 <p align="center">
@@ -20,21 +20,23 @@
 
 ## 👩‍💻 À propos de moi
 
-- 🎓 **Parcours académique** : 2 années de classes préparatoires scientifiques $\rightarrow$ 1 an de cycle ingénieur $\rightarrow$ L3 Sécurité Informatique à l'**ESGIS Bénin**.
-- 🛡️ **Domaines d'exploration** : Sécurité des Réseaux, Cyberdéfense (Blue Team), Sécurité Web & Applicative (OWASP Top 10), Durcissement système (Hardening).
+- 🎓 **Parcours académique** : 2 années de classes préparatoires scientifiques (CPGE) → 1 an de cycle ingénieur → L3 Sécurité Informatique à l'**ESGIS Bénin**.
+- 🎯 **Spécialisation cible** : **Sécurité Web & Applicative (AppSec / DevSecOps)** — audit de vulnérabilités (OWASP Top 10), sécurisation d'APIs REST et automatisation Python, avec un solide socle **Réseaux & Pare-feu**.
 - ⚙️ **Méthodologie** : Une solide discipline scientifique mise au service du code, de l'analyse de vulnérabilités et du déploiement de labs concrets.
-- 🤝 **Disponibilité** : Ouverte aux opportunités de stage, aux projets de recherche, aux collaborations techniques et aux contributions open source.
+- 🤝 **Disponibilité** : Ouverte aux opportunités de stage en cybersécurité / sécurité applicative, aux projets de recherche et aux collaborations techniques.
 
 ---
 
 ## 🛠️ Stack Technique
 
-### Sécurité & Réseaux
+### Sécurité, Réseaux & Labs
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Fortinet](https://img.shields.io/badge/Fortinet-NSE%201--3-EE3124?style=flat-square&logo=fortinet&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-R%C3%A9seaux-0284C7?style=flat-square)
-![OWASP](https://img.shields.io/badge/OWASP-Web%20Security-e11d48?style=flat-square)
+![OWASP](https://img.shields.io/badge/OWASP-Top%2010-e11d48?style=flat-square)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)
 
 ### Langages & Backend
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -60,23 +62,24 @@
 
 | Projet | Description | Architecture | Lien |
 | :--- | :--- | :--- | :---: |
-| **KTN-Shoes** | Plateforme e-commerce complète avec catalogue produits dynamique, gestion de panier et interface responsive. | **Front** : HTML5 / CSS3 / JS<br>**Back** : Logique serveur & données | [Dépôt](https://github.com/Joinita-AHITCHEME/KTN-Shoes) |
+| **KTN-Shoes** | Plateforme e-commerce complète avec catalogue dynamique, gestion de panier et durcissement applicatif en cours (AppSec / OWASP). | **Front** : HTML5 / CSS3 / JS<br>**Back** : Logique serveur & données | [Dépôt](https://github.com/Joinita-AHITCHEME/KTN-Shoes) |
 | **Real-Time Chat App** | Application de messagerie instantanée avec transmission bidirectionnelle en temps réel. | **Back** : Node.js / Express<br>**Com** : WebSockets | [Dépôt](https://github.com/Joinita-AHITCHEME/freecodecamp-chat-app) |
 | **Movie Watchlist API** | API REST pour la gestion et l'organisation d'une collection collaborative de films. | **Back** : Node.js / Express<br>**Arch** : Architecture RESTful | [Dépôt](https://github.com/Joinita-AHITCHEME/build-a-family-movie-watchlist-api) |
-| **Cybersecurity Labs** *(En cours)* | Environnement de labs pratiques : scripts d'automatisation de durcissement, audits et analyse réseau. | **Système** : Linux, Bash, Wireshark | *En développement* |
+| **Cybersecurity Labs** *(En cours)* | Labs pratiques de sécurité web (PortSwigger / Root-Me), scripts Python d'audit et durcissement système. | **Sécurité** : Linux, Python, Wireshark | *En développement* |
 
 ---
 
 ## 📜 Certifications & Formations
 
-| Certification / Formation | Organisme | Compétences Validées | Vérification |
+| Certification | Organisme | Date & Identifiant | Vérification / Document |
 | :--- | :--- | :--- | :---: |
-| **Back-End Development and APIs** | **freeCodeCamp** | APIs REST, Node.js, Express, Microservices, MongoDB (~300h) | [Vérifier](https://freecodecamp.org/certification/fcc-31e82e30-258f-4f8a-87e6-0c60f43fa08c/back-end-development-and-apis-v9) |
-| **JavaScript Algorithms & Data Structures** | **freeCodeCamp** | Algorithmique, ES6+, Programmation orientée objet, logique (~300h) | [Vérifier](https://freecodecamp.org/certification/fcc-31e82e30-258f-4f8a-87e6-0c60f43fa08c/javascript-v9) |
-| **Gérez du code avec Git et GitHub** | **OpenClassrooms** | Gestion de versions, workflows Git, collaboration en équipe | *Validé (100%)* |
-| **Créez votre site web avec HTML5 et CSS3** | **OpenClassrooms** | Intégration web moderne, Responsive Design, sémantique HTML | *Validé (100%)* |
-| **Fondamentaux Réseaux & Cyberdéfense** | **Cisco NetAcad** | Protocoles TCP/IP, sécurité des équipements & architecture réseau | *En cours* |
-| **Classes Préparatoires Scientifiques (CPGE)** | **Cycle Préparatoire** | Rigueur mathématique, modélisation physique, endurance analytique | *2 ans validés* |
+| **Fortinet NSE 3 Certified in Cybersecurity** | **Fortinet** | Déc. 2026 · Code : `7650218761JA` | [Voir PDF](./certifications/fortinet-nse-3.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
+| **Fortinet NSE 2 Certified in Cybersecurity** | **Fortinet** | Déc. 2026 · Code : `7550098734JA` | [Voir PDF](./certifications/fortinet-nse-2.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
+| **Fortinet NSE 1 Certified in Cybersecurity** | **Fortinet** | Nov. 2026 · Code : `9716518325JA` | [Voir PDF](./certifications/fortinet-nse-1.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
+| **Introduction à la cybersécurité** | **Cisco NetAcad** | Déc. 2026 · ID : `d5505337-1eab-4ca0-976d-9491725430b7` | [Voir PDF](./certifications/cisco-introduction-cybersecurite.pdf) |
+| **Networking Basics** | **Cisco NetAcad** | Nov. 2026 · ID : `949ec7d2-924d-4f54-9b19-f1b7115a6d48` | [Voir PDF](./certifications/cisco-networking-basics.pdf) |
+| **Back-End Development and APIs** | **freeCodeCamp** | Oct. 2026 · ~300h (Node.js, Express, APIs) | [Vérifier en ligne](https://freecodecamp.org/certification/fcc-31e82e30-258f-4f8a-87e6-0c60f43fa08c/back-end-development-and-apis-v9) |
+| **JavaScript Developer Certification** | **freeCodeCamp** | Oct. 2026 · ~300h (ES6+, Algorithmique) | [Vérifier en ligne](https://freecodecamp.org/certification/fcc-31e82e30-258f-4f8a-87e6-0c60f43fa08c/javascript-v9) |
 
 ---
 
