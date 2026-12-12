@@ -29,14 +29,21 @@
 
 ## 🛠️ Stack Technique
 
-### Sécurité, Réseaux & Labs
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+### Sécurité & Réseaux
 ![Fortinet](https://img.shields.io/badge/Fortinet-NSE%201--3-EE3124?style=flat-square&logo=fortinet&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-Packet%20Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-Top%2010-e11d48?style=flat-square)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)
+
+### Systèmes, Virtualisation & Labs
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Metasploitable](https://img.shields.io/badge/Metasploitable-Pentest%20Lab-e11d48?style=flat-square)
+![Dojo](https://img.shields.io/badge/Web%20Security%20Dojo-Lab-7c3aed?style=flat-square)
+![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ### Langages & Backend
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
