@@ -72,7 +72,7 @@
 | **KTN-Shoes** | Plateforme e-commerce complète avec catalogue dynamique, gestion de panier et durcissement applicatif en cours (AppSec / OWASP). | **Front** : HTML5 / CSS3 / JS<br>**Back** : Logique serveur & données | [Dépôt](https://github.com/Joinita-AHITCHEME/KTN-Shoes) |
 | **Real-Time Chat App** | Application de messagerie instantanée avec transmission bidirectionnelle en temps réel. | **Back** : Node.js / Express<br>**Com** : WebSockets | [Dépôt](https://github.com/Joinita-AHITCHEME/freecodecamp-chat-app) |
 | **Movie Watchlist API** | API REST pour la gestion et l'organisation d'une collection collaborative de films. | **Back** : Node.js / Express<br>**Arch** : Architecture RESTful | [Dépôt](https://github.com/Joinita-AHITCHEME/build-a-family-movie-watchlist-api) |
-| **Cybersecurity Labs** *(En cours)* | Labs pratiques de sécurité web (PortSwigger / Root-Me), scripts Python d'audit et durcissement système. | **Sécurité** : Linux, Python, Wireshark | *En développement* |
+| **VulnBox Audit & Remediation Lab** | Audit d'intrusion contrôlé (Metasploit & exploitation manuelle `curl`) sur 6 vecteurs critiques, avec analyse de cause racine et checklist de durcissement. | **Offensif** : Kali, Metasploit, `curl`<br>**Défensif** : Hardening Linux/Web | [Dépôt](https://github.com/Joinita-AHITCHEME/vulnbox-audit-remediation-lab) |
 
 ---
 
