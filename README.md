@@ -73,11 +73,11 @@
 
 | Certification | Organisme | Date & Identifiant | Vérification / Document |
 | :--- | :--- | :--- | :---: |
-| **Fortinet NSE 3 Certified in Cybersecurity** | **Fortinet** | Déc. 2026 · Code : `7650218761JA` | [Voir PDF](./certifications/fortinet-nse-3.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
-| **Fortinet NSE 2 Certified in Cybersecurity** | **Fortinet** | Déc. 2026 · Code : `7550098734JA` | [Voir PDF](./certifications/fortinet-nse-2.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
-| **Fortinet NSE 1 Certified in Cybersecurity** | **Fortinet** | Nov. 2026 · Code : `9716518325JA` | [Voir PDF](./certifications/fortinet-nse-1.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
-| **Introduction à la cybersécurité** | **Cisco NetAcad** | Déc. 2026 · ID : `d5505337-1eab-4ca0-976d-9491725430b7` | [Voir PDF](./certifications/cisco-introduction-cybersecurite.pdf) |
-| **Networking Basics** | **Cisco NetAcad** | Nov. 2026 · ID : `949ec7d2-924d-4f54-9b19-f1b7115a6d48` | [Voir PDF](./certifications/cisco-networking-basics.pdf) |
+| **Fortinet NSE 3 Certified in Cybersecurity** | **Fortinet** | Déc. 2026 · Code : `7650218761JA` | [Voir PDF](https://github.com/Joinita-AHITCHEME/Joinita-AHITCHEME/blob/main/certifications/Fortinet%20NSE%203%20Certified%20in%20Cybersecurity.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
+| **Fortinet NSE 2 Certified in Cybersecurity** | **Fortinet** | Déc. 2026 · Code : `7550098734JA` | [Voir PDF](https://github.com/Joinita-AHITCHEME/Joinita-AHITCHEME/blob/main/certifications/Fortinet%20NSE%202%20Certified%20in%20Cybersecurity.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
+| **Fortinet NSE 1 Certified in Cybersecurity** | **Fortinet** | Nov. 2026 · Code : `9716518325JA` | [Voir PDF](https://github.com/Joinita-AHITCHEME/Joinita-AHITCHEME/blob/main/certifications/Fortinet%20NSE%201%20Certified%20in%20Cybersecurity.pdf) · [Vérifier](https://training.fortinet.com/admin/tool/certificate/index.php) |
+| **Introduction à la cybersécurité** | **Cisco NetAcad** | Déc. 2026 · ID : `d5505337-1eab-4ca0-976d-9491725430b7` | [Voir PDF](https://github.com/Joinita-AHITCHEME/Joinita-AHITCHEME/blob/main/certifications/Introduction_to_Cybersecurity_certificate_d5505337-1eab-4ca0-976d-9491725430b7.pdf) |
+| **Networking Basics** | **Cisco NetAcad** | Nov. 2026 · ID : `949ec7d2-924d-4f54-9b19-f1b7115a6d48` | [Voir PDF](https://github.com/Joinita-AHITCHEME/Joinita-AHITCHEME/blob/main/certifications/Networking_Basics_certificate_949ec7d2-924d-4f54-9b19-f1b7115a6d48.pdf) |
 | **Back-End Development and APIs** | **freeCodeCamp** | Oct. 2026 · ~300h (Node.js, Express, APIs) | [Vérifier en ligne](https://freecodecamp.org/certification/fcc-31e82e30-258f-4f8a-87e6-0c60f43fa08c/back-end-development-and-apis-v9) |
 | **JavaScript Developer Certification** | **freeCodeCamp** | Oct. 2026 · ~300h (ES6+, Algorithmique) | [Vérifier en ligne](https://freecodecamp.org/certification/fcc-31e82e30-258f-4f8a-87e6-0c60f43fa08c/javascript-v9) |
 
